@@ -3,208 +3,256 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arvindh's Academy Hata</title>
+<title>Arvindh’s Academy Hata</title>
+
+<!-- SWIPER CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
 
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#020617;color:white;}
-
-header{text-align:center;padding:20px;background:#000;}
-.logo{width:90px;}
-header h1{color:#f97316;margin:10px 0 5px;font-size:32px;}
-header p{color:#22c55e;margin:0;}
-
-nav{background:#020617;display:flex;justify-content:center;flex-wrap:wrap;padding:10px;position:sticky;top:0;}
-nav a{color:white;text-decoration:none;margin:8px 12px;font-weight:bold;}
-nav a:hover{color:#22c55e;}
-
-.slider{width:100%;height:240px;background-size:cover;background-position:center;animation:slide 12s infinite;}
-@keyframes slide{
-0%{background-image:url('slide1.jpg');}
-25%{background-image:url('slide2.jpg');}
-50%{background-image:url('slide3.jpg');}
-75%{background-image:url('slide4.jpg');}
-100%{background-image:url('slide1.jpg');}
+/* ======== GLOBAL ======== */
+body {
+    margin: 0;
+    background: #080b12;
+    color: white;
+    font-family: "Poppins", sans-serif;
 }
 
-.section{padding:50px 15px;max-width:1000px;margin:auto;border-bottom:1px solid #1e293b;}
-.card{background:#020617;padding:25px;margin:20px 0;border-radius:12px;box-shadow:0 0 12px rgba(0,0,0,0.6);}
-
-h2{color:#22c55e;text-align:center;}
-
-.btn{background:#f97316;color:black;padding:12px 22px;border:none;border-radius:6px;font-weight:bold;cursor:pointer;}
-.btn:hover{background:#22c55e;color:white;}
-
-input,select,textarea{
-width:100%;padding:12px;margin:10px 0;border:none;border-radius:6px;
+/* ======== HEADER ======== */
+header {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    background: #0d1117;
+    border-bottom: 1px solid #222;
+}
+header img {
+    width: 60px;
+    margin-right: 15px;
+}
+header h1 {
+    color: #ff8800;
+    margin: 0;
+    font-size: 26px;
+    font-weight: 700;
+}
+header p {
+    margin: 0;
+    font-size: 12px;
+    color: #aaa;
 }
 
-.update{background:#0f172a;padding:15px;border-left:4px solid #22c55e;margin:10px 0;}
-
-.admin-card{display:flex;align-items:center;gap:15px;}
-.admin-card img{width:90px;border-radius:50%;border:2px solid #22c55e;}
-
-.login-box{
-max-width:350px;
-margin:20px auto;
-background:#020617;
-padding:20px;
-border-radius:10px;
-box-shadow:0 0 12px rgba(0,0,0,0.6);
+/* ======== NAVBAR ======== */
+nav {
+    padding: 10px;
+    background: #111721;
+    text-align: center;
+}
+nav a {
+    color: #ddd;
+    margin: 15px;
+    text-decoration: none;
+    font-size: 15px;
+}
+nav a:hover {
+    color: #ff8800;
 }
 
-footer{background:#000;text-align:center;padding:15px;color:#aaa;}
+/* ======== SLIDER ======== */
+.swiper-slide {
+    height: 270px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 40px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
 
-.fixed-btn{
-position:fixed;
-right:15px;
-bottom:15px;
-background:#22c55e;
-color:black;
-padding:12px 18px;
-border-radius:50px;
-font-weight:bold;
-text-decoration:none;
+.swiper-slide h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #ffb727;
+    text-shadow: 0 0 10px black;
+}
+.swiper-slide p {
+    font-size: 18px;
+    margin-top: -10px;
+    color: #f5f1e6;
+}
+
+/* slider arrows */
+.swiper-button-next,
+.swiper-button-prev {
+    color: #ffb727;
+}
+
+/* ======== WELCOME SECTION ======== */
+.welcome {
+    padding: 30px;
+}
+.welcome h2 {
+    font-size: 26px;
+    color: #22dd88;
+    text-shadow: 0 0 10px #22dd88;
+}
+.box {
+    background: #0d1117;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #222;
+    margin-top: 15px;
+}
+
+/* ======== LOGIN BOX ======== */
+.login {
+    background: #111827;
+    padding: 20px;
+    width: 260px;
+    margin-top: 25px;
+    border-radius: 15px;
+    border: 1px solid #333;
+}
+.login h3 {
+    margin: 0;
+    margin-bottom: 15px;
+    color: #ff8800;
+}
+.login input,
+.login button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 12px;
+}
+.login button {
+    background: #22dd88;
+    color: black;
+    font-weight: bold;
+}
+
+/* ======== FOOTER ======== */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+/* ======== FLOATING WHATSAPP ======== */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #22dd88;
+    padding: 12px 18px;
+    border-radius: 40px;
+    color: black;
+    font-weight: 700;
+    text-decoration: none;
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header>
-<img src="logo.png" class="logo">
-<h1>Arvindh's Academy Hata</h1>
-<p>Aap Sapne Dekho, Use Pura Hum Karenge</p>
+    <img src="logo.png">
+    <div>
+        <h1>Arvindh’s Academy Hata</h1>
+        <p>Best Coaching Institute for Class 1st to 12th</p>
+    </div>
 </header>
 
+<!-- NAVBAR -->
 <nav>
-<a href="#home">Home</a>
-<a href="#updates">Updates</a>
-<a href="#admin">Admin</a>
-<a href="#results">Results</a>
-<a href="#admission">Admission</a>
-<a href="#contact">Contact</a>
+    <a href="#">Home</a>
+    <a href="#">Updates</a>
+    <a href="#">Results</a>
+    <a href="#">Admin</a>
+    <a href="#">Admission</a>
+    <a href="#">Contact</a>
 </nav>
 
-<div class="slider"></div>
+<!-- SLIDER -->
+<div class="swiper mySwiper">
+    <div class="swiper-wrapper">
 
-<!-- HOME + LOGIN -->
-<section class="section" id="home">
-<h2>Welcome</h2>
-<div class="card">
-<p>Best Coaching Institute for Class 6th to 12th</p>
-<p>Quality Education | Personal Guidance | Guaranteed Growth</p>
+        <div class="swiper-slide" style="background-image:url('slide1.jpg')">
+            <h1>Director</h1>
+            <p>Arvindh Verma — B.Ed, CTET</p>
+        </div>
+
+        <div class="swiper-slide" style="background-image:url('slide2.jpg')">
+            <h1>Best Coaching</h1>
+            <p>Classes 1st to 12th</p>
+        </div>
+
+        <div class="swiper-slide" style="background-image:url('slide3.jpg')">
+            <h1>Excellence</h1>
+            <p>Smart Learning System</p>
+        </div>
+
+        <div class="swiper-slide" style="background-image:url('slide4.jpg')">
+            <h1>Success</h1>
+            <p>Guaranteed Growth</p>
+        </div>
+
+        <div class="swiper-slide" style="background-image:url('slide5.jpg')">
+            <h1>Admission Open</h1>
+            <p>Enroll Today!</p>
+        </div>
+
+    </div>
+
+    <!-- slider controls -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
 </div>
 
-<h2>Student Login</h2>
-<div class="login-box">
-<form onsubmit="return loginCheck()">
-<input type="text" id="uid" placeholder="Student ID" required>
-<input type="password" id="upass" placeholder="Password" required>
-<button type="submit" class="btn">Login</button>
-<p id="loginMsg" style="text-align:center;"></p>
-</form>
-</div>
+<!-- WELCOME SECTION -->
+<section class="welcome">
+    <h2>Welcome</h2>
+
+    <div class="box">
+        <p>✔ Smart Classroom</p>
+        <p>✔ Experienced Teachers</p>
+        <p>✔ Weekly Tests</p>
+        <p>✔ Best Results in Hata Region</p>
+    </div>
+
+    <div class="login">
+        <h3>Student Login</h3>
+        <input type="text" placeholder="Student ID">
+        <input type="password" placeholder="Password">
+        <button>Login</button>
+    </div>
 </section>
 
-<!-- UPDATES -->
-<section class="section" id="updates">
-<h2>Latest Updates</h2>
-<div class="update">📢 New Batch Started - 2026</div>
-<div class="update">📝 Admission Open</div>
-<div class="update">🏆 Scholarship Test Soon</div>
-</section>
-
-<!-- ADMIN -->
-<section class="section" id="admin">
-<h2>Director / Admin</h2>
-<div class="card admin-card">
-<img src="admin.jpg">
-<div>
-<h3>Arvindh Verma</h3>
-<p>B.Ed, CTET Qualified</p>
-<p>10+ Years Experience</p>
-</div>
-</div>
-</section>
-
-<!-- RESULTS -->
-<section class="section" id="results">
-<h2>Our Results</h2>
-<div class="card">
-<ul>
-<li>2025: 90%+ Pass</li>
-<li>2024: District Topper</li>
-<li>2023: 100% Result</li>
-<li>500+ Successful Students</li>
-</ul>
-</div>
-</section>
-
-<!-- ADMISSION -->
-<section class="section" id="admission">
-<h2>Online Admission</h2>
-<div class="card">
-
-<form action="https://formsubmit.co/arvindhacademy07@gmail.com" method="POST">
-
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_subject" value="New Admission - Arvindh Academy">
-
-<input type="text" name="name" placeholder="Student Name" required>
-
-<select name="class" required>
-<option value="">Select Class</option>
-<option>6th</option><option>7th</option><option>8th</option>
-<option>9th</option><option>10th</option><option>11th</option><option>12th</option>
-</select>
-
-<input type="tel" name="mobile" placeholder="Mobile Number" required>
-
-<input type="email" name="email" placeholder="Email (Optional)">
-
-<textarea name="message" placeholder="Message"></textarea>
-
-<button type="submit" class="btn">Submit</button>
-
-</form>
-
-<p style="text-align:center;margin-top:10px;">💵 Fees Mode: Cash Only</p>
-</div>
-</section>
-
-<!-- CONTACT -->
-<section class="section" id="contact">
-<h2>Contact Us</h2>
-<div class="card">
-<p>📞 7050612085</p>
-<p>📧 arvindhacademy07@gmail.com</p>
-<p>📍 Hata, Above Nidhi Communication</p>
-</div>
-</section>
-
-<a href="https://wa.me/917050612085" class="fixed-btn">WhatsApp</a>
-
+<!-- FOOTER -->
 <footer>
-<p>© 2026 Arvindh's Academy Hata | All Rights Reserved</p>
+    © 2026 Arvindh’s Academy Hata  
 </footer>
 
-<script>
-function loginCheck(){
-var id=document.getElementById("uid").value;
-var pass=document.getElementById("upass").value;
+<!-- WHATSAPP -->
+<a class="whatsapp" href="#">WhatsApp</a>
 
-if(id==="student123" && pass==="12345"){
-document.getElementById("loginMsg").style.color="lightgreen";
-document.getElementById("loginMsg").innerHTML="Login Successful!";
-}
-else{
-document.getElementById("loginMsg").style.color="red";
-document.getElementById("loginMsg").innerHTML="Invalid ID or Password";
-}
-return false;
-}
+<!-- SWIPER JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+/* SLIDER JS */
+var swiper = new Swiper(".mySwiper", {
+    autoplay: { delay: 3000 },
+    loop: true,
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    }
+});
 </script>
 
 </body>
 </html>
+
